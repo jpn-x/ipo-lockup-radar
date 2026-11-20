@@ -1,5 +1,126 @@
 [
   {
+    "ticker": "657A",
+    "name": "HiJoJo Partners",
+    "ipo_date": "2026-11-20",
+    "market": "東証グロース",
+    "initial_price": 560,
+    "lockups": [
+      {
+        "label": "VC・主要株主（180日）",
+        "release_date": "2027-05-18",
+        "shares": 2237916889,
+        "holders": [
+          {
+            "name": "メンザス・スピリドン代表取締役",
+            "shares": 2100000040,
+            "type": "founder"
+          },
+          {
+            "name": "濱田 智彦取締役",
+            "shares": 45000008,
+            "type": "other"
+          },
+          {
+            "name": "杉浦 英和元取締役",
+            "shares": 4500000,
+            "type": "other",
+            "ratio": 8.64,
+            "tekiyo": "元取締役"
+          },
+          {
+            "name": "株式会社クレディセゾン",
+            "shares": 25641024,
+            "type": "other"
+          },
+          {
+            "name": "秋山 典文代表取締役",
+            "shares": 2500000,
+            "type": "founder",
+            "ratio": 4.8,
+            "tekiyo": "代表取締役共同社長"
+          },
+          {
+            "name": "みずほ証券株式会社",
+            "shares": 1561748,
+            "type": "corporate",
+            "ratio": 3.0,
+            "tekiyo": "金融商品取引業者"
+          },
+          {
+            "name": "株式会社エムティーアイ",
+            "shares": 12820512,
+            "type": "other"
+          },
+          {
+            "name": "株式会社Finatextホールディングス",
+            "shares": 12820512,
+            "type": "founder"
+          },
+          {
+            "name": "谷家 衛",
+            "shares": 1282051,
+            "type": "other",
+            "ratio": 2.46,
+            "tekiyo": "特別利害関係者など"
+          },
+          {
+            "name": "SBI Ventures Two株式会社VC",
+            "shares": 581395,
+            "type": "vc",
+            "ratio": 1.12,
+            "tekiyo": "投資業(ﾌｧﾝﾄﾞ)"
+          },
+          {
+            "name": "ﾒﾝｻﾞｽ･ｽﾋﾟﾘﾄﾞﾝ",
+            "shares": 21000000,
+            "type": "other",
+            "ratio": 40.3,
+            "tekiyo": "代表取締役共同社長"
+          },
+          {
+            "name": "浜田智彦",
+            "shares": 4500000,
+            "type": "other",
+            "ratio": 8.64,
+            "tekiyo": "取締役"
+          },
+          {
+            "name": "(株)ｸﾚﾃﾞｨｾｿﾞﾝ",
+            "shares": 2564102,
+            "type": "other",
+            "ratio": 4.92,
+            "tekiyo": "特別利害関係者など"
+          },
+          {
+            "name": "(株)ｴﾑﾃｨｰｱｲ",
+            "shares": 1282051,
+            "type": "other",
+            "ratio": 2.46,
+            "tekiyo": "特別利害関係者など"
+          },
+          {
+            "name": "(株)Finatextﾎｰﾙﾃﾞｨﾝｸﾞｽ",
+            "shares": 1282051,
+            "type": "other",
+            "ratio": 2.46,
+            "tekiyo": "特別利害関係者など"
+          },
+          {
+            "name": "MUFJｲﾉﾍﾞﾊﾟｰﾄﾅｰｽﾞ2号投組",
+            "shares": 581395,
+            "type": "other",
+            "ratio": 1.12,
+            "tekiyo": "投資業(ﾌｧﾝﾄﾞ)"
+          }
+        ]
+      }
+    ],
+    "stock_options": [],
+    "notes": "auto-scraped from ipokabu.net",
+    "prospectus_url": ""
+  },
+  {
     "ticker": "660A",
     "name": "RECEPTIONIST",
     "ipo_date": "2026-11-10",
