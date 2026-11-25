@@ -1,5 +1,144 @@
 [
   {
+    "ticker": "664A",
+    "name": "TOKIUM",
+    "ipo_date": "2026-11-25",
+    "market": "東証グロース",
+    "initial_price": 1620,
+    "lockups": [
+      {
+        "label": "VC・主要株主（90日）",
+        "release_date": "2027-02-22",
+        "shares": 331421323,
+        "holders": [
+          {
+            "name": "黒﨑 賢一代表取締役",
+            "shares": 134182012,
+            "type": "founder"
+          },
+          {
+            "name": "株式会社96代表取締役の資産管理会社",
+            "shares": 134182012,
+            "type": "founder"
+          },
+          {
+            "name": "ニッセイ・キャピタル6号投資事業有限責任組合VC",
+            "shares": 9940009,
+            "type": "vc"
+          },
+          {
+            "name": "ジャフコSV6投資事業有限責任組合VC",
+            "shares": 9168008,
+            "type": "vc"
+          },
+          {
+            "name": "TGVest Asia Partners II (Taiwan), L.P.PE",
+            "shares": 7633907,
+            "type": "vc"
+          },
+          {
+            "name": "ニッセイ・キャピタル9号投資事業有限責任組合VC",
+            "shares": 7500007,
+            "type": "vc"
+          },
+          {
+            "name": "株式会社リロクラブ",
+            "shares": 6373206,
+            "type": "other"
+          },
+          {
+            "name": "JICベンチャー・グロース・ファンド1号投資事業有限責任組合VC",
+            "shares": 6310006,
+            "type": "vc"
+          },
+          {
+            "name": "IF Growth Opportunity Fund I, L.P.VC",
+            "shares": 4030003,
+            "type": "vc"
+          },
+          {
+            "name": "ニッセイ・キャピタル5号投資事業有限責任組合VC",
+            "shares": 3930003,
+            "type": "vc"
+          },
+          {
+            "name": "黒崎賢一",
+            "shares": 1341820,
+            "type": "other",
+            "ratio": 12.79,
+            "tekiyo": "代表取締役"
+          },
+          {
+            "name": "(株)96",
+            "shares": 1341820,
+            "type": "other",
+            "ratio": 12.79,
+            "tekiyo": "役員らが議決権の過半数所有"
+          },
+          {
+            "name": "ﾆｯｾｲ･ｷｬﾋﾟﾀﾙ6号投組",
+            "shares": 994000,
+            "type": "other",
+            "ratio": 9.48,
+            "tekiyo": "投資業(ﾌｧﾝﾄﾞ)"
+          },
+          {
+            "name": "ｼﾞｬﾌｺSV6投組",
+            "shares": 916800,
+            "type": "other",
+            "ratio": 8.74,
+            "tekiyo": "投資業(ﾌｧﾝﾄﾞ)"
+          },
+          {
+            "name": "TGVest Asia Partners II Taiwan",
+            "shares": 763390,
+            "type": "other",
+            "ratio": 7.28,
+            "tekiyo": "投資業(ﾌｧﾝﾄﾞ)"
+          },
+          {
+            "name": "ﾆｯｾｲ･ｷｬﾋﾟﾀﾙ9号投組",
+            "shares": 750000,
+            "type": "other",
+            "ratio": 7.15,
+            "tekiyo": "投資業(ﾌｧﾝﾄﾞ)"
+          },
+          {
+            "name": "(株)ﾘﾛｸﾗﾌﾞ",
+            "shares": 637320,
+            "type": "other",
+            "ratio": 6.08,
+            "tekiyo": "特別利害関係者など"
+          },
+          {
+            "name": "JICﾍﾞﾝﾁｬｰ･ｸﾞﾛｰｽ･ﾌｧﾝﾄﾞ1号投組",
+            "shares": 631000,
+            "type": "other",
+            "ratio": 6.02,
+            "tekiyo": "投資業(ﾌｧﾝﾄﾞ)"
+          },
+          {
+            "name": "IF Growth Opportunity F I,L.P.",
+            "shares": 403000,
+            "type": "vc",
+            "ratio": 3.84,
+            "tekiyo": "投資業(ﾌｧﾝﾄﾞ)"
+          },
+          {
+            "name": "ﾆｯｾｲ･ｷｬﾋﾟﾀﾙ5号投組",
+            "shares": 393000,
+            "type": "other",
+            "ratio": 3.75,
+            "tekiyo": "投資業(ﾌｧﾝﾄﾞ)"
+          }
+        ]
+      }
+    ],
+    "stock_options": [],
+    "notes": "auto-scraped from ipokabu.net",
+    "prospectus_url": ""
+  },
+  {
     "ticker": "657A",
     "name": "HiJoJo Partners",
     "ipo_date": "2026-11-20",
