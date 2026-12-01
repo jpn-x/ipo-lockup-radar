@@ -1,5 +1,124 @@
 [
   {
+    "ticker": "667A",
+    "name": "ジャパンホームシールド",
+    "ipo_date": "2026-11-30",
+    "market": "東証スタンダード",
+    "initial_price": 1240,
+    "lockups": [
+      {
+        "label": "VC・主要株主（180日）",
+        "release_date": "2027-05-28",
+        "shares": 697739097,
+        "holders": [
+          {
+            "name": "MCP５投資事業有限責任組合PE",
+            "shares": 479650067,
+            "type": "vc"
+          },
+          {
+            "name": "株式会社テノックス",
+            "shares": 209850029,
+            "type": "other"
+          },
+          {
+            "name": "株式会社東京カンテイ",
+            "shares": 1000001,
+            "type": "other"
+          },
+          {
+            "name": "勅使河原 隆巳代表取締役",
+            "shares": 70000,
+            "type": "founder",
+            "ratio": 0.98,
+            "tekiyo": "代表取締役社長"
+          },
+          {
+            "name": "北野 敦之取締役",
+            "shares": 30000,
+            "type": "other",
+            "ratio": 0.42,
+            "tekiyo": "取締役"
+          },
+          {
+            "name": "田生 裕典取締役",
+            "shares": 20000,
+            "type": "other",
+            "ratio": 0.28,
+            "tekiyo": "取締役など"
+          },
+          {
+            "name": "―従業員",
+            "shares": 50000,
+            "type": "other"
+          },
+          {
+            "name": "―従業員",
+            "shares": 30000,
+            "type": "other"
+          },
+          {
+            "name": "―執行役員",
+            "shares": 30000,
+            "type": "other"
+          },
+          {
+            "name": "今井 紀章",
+            "shares": 3000,
+            "type": "other",
+            "ratio": 0.04,
+            "tekiyo": "子会社の取締役など"
+          },
+          {
+            "name": "MCP5投組",
+            "shares": 4796500,
+            "type": "other",
+            "ratio": 67.09,
+            "tekiyo": "投資業(ﾌｧﾝﾄﾞ)"
+          },
+          {
+            "name": "(株)ﾃﾉｯｸｽ",
+            "shares": 2098500,
+            "type": "other",
+            "ratio": 29.35,
+            "tekiyo": "その他の関係会社"
+          },
+          {
+            "name": "(株)東京ｶﾝﾃｲ",
+            "shares": 100000,
+            "type": "other",
+            "ratio": 1.4,
+            "tekiyo": "資本業務提携先"
+          },
+          {
+            "name": "匿名1",
+            "shares": 5000,
+            "type": "other",
+            "ratio": 0.07,
+            "tekiyo": "従業員"
+          },
+          {
+            "name": "匿名2",
+            "shares": 3000,
+            "type": "other",
+            "ratio": 0.04,
+            "tekiyo": "従業員"
+          },
+          {
+            "name": "匿名3",
+            "shares": 3000,
+            "type": "other",
+            "ratio": 0.04,
+            "tekiyo": "執行役員"
+          }
+        ]
+      }
+    ],
+    "stock_options": [],
+    "notes": "auto-scraped from ipokabu.net",
+    "prospectus_url": ""
+  },
+  {
     "ticker": "664A",
     "name": "TOKIUM",
     "ipo_date": "2026-11-25",
