@@ -1,5 +1,118 @@
 [
   {
+    "ticker": "669A",
+    "name": "M&Aロイヤルアドバイザリー",
+    "ipo_date": "2026-12-03",
+    "market": "東証グロース",
+    "initial_price": 220,
+    "lockups": [
+      {
+        "label": "主要株主（180日）",
+        "release_date": "2027-05-31",
+        "shares": 94093261,
+        "holders": [
+          {
+            "name": "荒川 有理代表取締役",
+            "shares": 7726160,
+            "type": "founder",
+            "ratio": 18.67,
+            "tekiyo": "代表取締役"
+          },
+          {
+            "name": "橋場 涼代表取締役社長",
+            "shares": 4566440,
+            "type": "founder",
+            "ratio": 11.04,
+            "tekiyo": "代表取締役社長"
+          },
+          {
+            "name": "MOONLIGHT株式会社代表取締役の資産管理会社",
+            "shares": 3340000,
+            "type": "founder",
+            "ratio": 8.07,
+            "tekiyo": "役員らが議決権の過半数所有"
+          },
+          {
+            "name": "SUNRISE株式会社代表取締役の資産管理会社",
+            "shares": 3340000,
+            "type": "founder",
+            "ratio": 8.07,
+            "tekiyo": "役員らが議決権の過半数所有"
+          },
+          {
+            "name": "株式会社SH代表取締役社長が議決権の過半数を所有する会社",
+            "shares": 30000007,
+            "type": "founder"
+          },
+          {
+            "name": "株式会社RH代表取締役社長が議決権の過半数を所有する会社",
+            "shares": 30000007,
+            "type": "founder"
+          },
+          {
+            "name": "桜井 博一取締役",
+            "shares": 2380263,
+            "type": "other",
+            "ratio": 5.75,
+            "tekiyo": "専務取締役"
+          },
+          {
+            "name": "中川 徹哉従業員",
+            "shares": 1677932,
+            "type": "other",
+            "ratio": 4.05,
+            "tekiyo": "従業員"
+          },
+          {
+            "name": "白木 大二朗従業員",
+            "shares": 1469668,
+            "type": "other",
+            "ratio": 3.55,
+            "tekiyo": "従業員"
+          },
+          {
+            "name": "小笠原 彰紀従業員",
+            "shares": 1270667,
+            "type": "other",
+            "ratio": 3.07,
+            "tekiyo": "従業員"
+          },
+          {
+            "name": "(株)SH",
+            "shares": 3000000,
+            "type": "other",
+            "ratio": 7.25,
+            "tekiyo": "役員らが議決権の過半数所有"
+          },
+          {
+            "name": "(株)RH",
+            "shares": 3000000,
+            "type": "other",
+            "ratio": 7.25,
+            "tekiyo": "役員らが議決権の過半数所有"
+          },
+          {
+            "name": "小西寛隆",
+            "shares": 1170687,
+            "type": "other",
+            "ratio": 2.83,
+            "tekiyo": "従業員"
+          },
+          {
+            "name": "秋本陽介",
+            "shares": 1151430,
+            "type": "other",
+            "ratio": 2.78,
+            "tekiyo": "従業員"
+          }
+        ]
+      }
+    ],
+    "stock_options": [],
+    "notes": "auto-scraped from ipokabu.net",
+    "prospectus_url": ""
+  },
+  {
     "ticker": "667A",
     "name": "ジャパンホームシールド",
     "ipo_date": "2026-11-30",
@@ -758,7 +871,7 @@
       {
         "label": "VC・主要株主（180日）",
         "release_date": "2027-05-02",
-        "shares": 1025150773,
+        "shares": 775518923,
         "holders": [
           {
             "name": "イ・チャンス代表取締役",
@@ -767,23 +880,31 @@
           },
           {
             "name": "Atinum Growth Fund 2020VC",
-            "shares": 224315111,
-            "type": "vc"
+            "shares": 2243151,
+            "type": "vc",
+            "ratio": 11.09,
+            "tekiyo": "投資業(ﾌｧﾝﾄﾞ)"
           },
           {
             "name": "KDDI Open Innovation Fund3号CVC",
-            "shares": 10457745,
-            "type": "vc"
+            "shares": 1045774,
+            "type": "vc",
+            "ratio": 5.17,
+            "tekiyo": "投資業(ﾌｧﾝﾄﾞ)"
           },
           {
             "name": "Intervest Deep-Tech FundVC",
-            "shares": 9887784,
-            "type": "vc"
+            "shares": 988778,
+            "type": "vc",
+            "ratio": 4.89,
+            "tekiyo": "投資業(ﾌｧﾝﾄﾞ)"
           },
           {
             "name": "佐藤 康雄取締役",
-            "shares": 9680004,
-            "type": "other"
+            "shares": 968000,
+            "type": "other",
+            "ratio": 4.79,
+            "tekiyo": "取締役"
           },
           {
             "name": "Sparklabs Ventures Ignition Fund, LPVC",
@@ -792,8 +913,10 @@
           },
           {
             "name": "Murex Wave No.3 FundVC",
-            "shares": 6331973,
-            "type": "vc"
+            "shares": 633197,
+            "type": "vc",
+            "ratio": 3.13,
+            "tekiyo": "投資業(ﾌｧﾝﾄﾞ)"
           },
           {
             "name": "SK TELECOM INNOVATION FUND, L.PCVC",
@@ -807,8 +930,38 @@
           },
           {
             "name": "KDDI Open Innovation Fund2号CVC",
-            "shares": 4649962,
-            "type": "vc"
+            "shares": 464996,
+            "type": "vc",
+            "ratio": 2.3,
+            "tekiyo": "投資業(ﾌｧﾝﾄﾞ)"
+          },
+          {
+            "name": "ｲ･ﾁｬﾝｽ",
+            "shares": 7403998,
+            "type": "other",
+            "ratio": 36.61,
+            "tekiyo": "代表取締役"
+          },
+          {
+            "name": "Sparklabs Ignition Fund, LP",
+            "shares": 759857,
+            "type": "other",
+            "ratio": 3.76,
+            "tekiyo": "投資業(ﾌｧﾝﾄﾞ)"
+          },
+          {
+            "name": "SK TELECOM INNOVATION F, L.P.",
+            "shares": 622190,
+            "type": "vc",
+            "ratio": 3.08,
+            "tekiyo": "投資業(ﾌｧﾝﾄﾞ)"
+          },
+          {
+            "name": "SK Naver-Stonebridge Rising",
+            "shares": 560788,
+            "type": "other",
+            "ratio": 2.77,
+            "tekiyo": "投資業(ﾌｧﾝﾄﾞ)"
           }
         ]
       }
@@ -2349,42 +2502,32 @@
       {
         "label": "VC・主要株主（90日）",
         "release_date": "2026-11-01",
-        "shares": 50902055,
+        "shares": 1268127705,
         "holders": [
           {
             "name": "吉田 大成代表取締役",
-            "shares": 4631900,
-            "type": "founder",
-            "ratio": 21.49,
-            "tekiyo": "代表取締役社長"
+            "shares": 463190021,
+            "type": "founder"
           },
           {
             "name": "KDDI株式会",
-            "shares": 2822202,
-            "type": "corporate",
-            "ratio": 13.09,
-            "tekiyo": "資本業務提携先"
+            "shares": 282220213,
+            "type": "corporate"
           },
           {
             "name": "伊藤忠食品株式会社",
-            "shares": 2351835,
-            "type": "other",
-            "ratio": 10.91,
-            "tekiyo": "資本業務提携先"
+            "shares": 235183510,
+            "type": "other"
           },
           {
             "name": "加藤産業株式会社",
-            "shares": 2351835,
-            "type": "other",
-            "ratio": 10.91,
-            "tekiyo": "資本業務提携先"
+            "shares": 235183510,
+            "type": "other"
           },
           {
             "name": "WiL Fund II, L.P.VC",
-            "shares": 1536150,
-            "type": "vc",
-            "ratio": 7.13,
-            "tekiyo": "投資業(ﾌｧﾝﾄﾞ)"
+            "shares": 15361507,
+            "type": "vc"
           },
           {
             "name": "DCM Ventures China Fund (DCM VIII), L.P.VC",
@@ -2403,50 +2546,13 @@
           },
           {
             "name": "菅原 千遥取締役",
-            "shares": 382100,
-            "type": "other",
-            "ratio": 1.77,
-            "tekiyo": "取締役執行役員"
+            "shares": 3821001,
+            "type": "other"
           },
           {
             "name": "Globis Fund Ⅴ, L.P.VC",
             "shares": 3812341,
             "type": "vc"
-          },
-          {
-            "name": "DCM Ventures China Fund (VIII)",
-            "shares": 1462060,
-            "type": "vc",
-            "ratio": 6.78,
-            "tekiyo": "投資業(ﾌｧﾝﾄﾞ)"
-          },
-          {
-            "name": "ｸﾞﾛｰﾋﾞｽ5号ﾌｧﾝﾄﾞ投組",
-            "shares": 894438,
-            "type": "other",
-            "ratio": 4.15,
-            "tekiyo": "投資業(ﾌｧﾝﾄﾞ)"
-          },
-          {
-            "name": "DBJｷｬﾋﾟﾀﾙ投組",
-            "shares": 579061,
-            "type": "other",
-            "ratio": 2.69,
-            "tekiyo": "投資業(ﾌｧﾝﾄﾞ)"
-          },
-          {
-            "name": "Globis Fund Ｖ, L.P.",
-            "shares": 381234,
-            "type": "vc",
-            "ratio": 1.77,
-            "tekiyo": "投資業(ﾌｧﾝﾄﾞ)"
-          },
-          {
-            "name": "味の素(株)",
-            "shares": 341297,
-            "type": "other",
-            "ratio": 1.58,
-            "tekiyo": "特別利害関係者など"
           }
         ]
       }
