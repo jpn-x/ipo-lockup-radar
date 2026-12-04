@@ -2502,32 +2502,42 @@
       {
         "label": "VC・主要株主（90日）",
         "release_date": "2026-11-01",
-        "shares": 1268127705,
+        "shares": 50902055,
         "holders": [
           {
             "name": "吉田 大成代表取締役",
-            "shares": 463190021,
-            "type": "founder"
+            "shares": 4631900,
+            "type": "founder",
+            "ratio": 21.49,
+            "tekiyo": "代表取締役社長"
           },
           {
             "name": "KDDI株式会",
-            "shares": 282220213,
-            "type": "corporate"
+            "shares": 2822202,
+            "type": "corporate",
+            "ratio": 13.09,
+            "tekiyo": "資本業務提携先"
           },
           {
             "name": "伊藤忠食品株式会社",
-            "shares": 235183510,
-            "type": "other"
+            "shares": 2351835,
+            "type": "other",
+            "ratio": 10.91,
+            "tekiyo": "資本業務提携先"
           },
           {
             "name": "加藤産業株式会社",
-            "shares": 235183510,
-            "type": "other"
+            "shares": 2351835,
+            "type": "other",
+            "ratio": 10.91,
+            "tekiyo": "資本業務提携先"
           },
           {
             "name": "WiL Fund II, L.P.VC",
-            "shares": 15361507,
-            "type": "vc"
+            "shares": 1536150,
+            "type": "vc",
+            "ratio": 7.13,
+            "tekiyo": "投資業(ﾌｧﾝﾄﾞ)"
           },
           {
             "name": "DCM Ventures China Fund (DCM VIII), L.P.VC",
@@ -2546,13 +2556,50 @@
           },
           {
             "name": "菅原 千遥取締役",
-            "shares": 3821001,
-            "type": "other"
+            "shares": 382100,
+            "type": "other",
+            "ratio": 1.77,
+            "tekiyo": "取締役執行役員"
           },
           {
             "name": "Globis Fund Ⅴ, L.P.VC",
             "shares": 3812341,
             "type": "vc"
+          },
+          {
+            "name": "DCM Ventures China Fund (VIII)",
+            "shares": 1462060,
+            "type": "vc",
+            "ratio": 6.78,
+            "tekiyo": "投資業(ﾌｧﾝﾄﾞ)"
+          },
+          {
+            "name": "ｸﾞﾛｰﾋﾞｽ5号ﾌｧﾝﾄﾞ投組",
+            "shares": 894438,
+            "type": "other",
+            "ratio": 4.15,
+            "tekiyo": "投資業(ﾌｧﾝﾄﾞ)"
+          },
+          {
+            "name": "DBJｷｬﾋﾟﾀﾙ投組",
+            "shares": 579061,
+            "type": "other",
+            "ratio": 2.69,
+            "tekiyo": "投資業(ﾌｧﾝﾄﾞ)"
+          },
+          {
+            "name": "Globis Fund Ｖ, L.P.",
+            "shares": 381234,
+            "type": "vc",
+            "ratio": 1.77,
+            "tekiyo": "投資業(ﾌｧﾝﾄﾞ)"
+          },
+          {
+            "name": "味の素(株)",
+            "shares": 341297,
+            "type": "other",
+            "ratio": 1.58,
+            "tekiyo": "特別利害関係者など"
           }
         ]
       }
