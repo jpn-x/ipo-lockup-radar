@@ -1,5 +1,150 @@
 [
   {
+    "ticker": "673A",
+    "name": "NOTA",
+    "ipo_date": "2026-12-09",
+    "market": "東証グロース",
+    "initial_price": 1430,
+    "lockups": [
+      {
+        "label": "VC・主要株主（180日）",
+        "release_date": "2027-06-06",
+        "shares": 2804920704,
+        "holders": [
+          {
+            "name": "濵渦 伸次代表取締役",
+            "shares": 2473265027,
+            "type": "founder"
+          },
+          {
+            "name": "株式会社オープンハウスグループ",
+            "shares": 77010008,
+            "type": "other"
+          },
+          {
+            "name": "株式会社セコイア",
+            "shares": 55676006,
+            "type": "other"
+          },
+          {
+            "name": "ANRI４号投資事業有限責任組合VC",
+            "shares": 50160005,
+            "type": "vc"
+          },
+          {
+            "name": "江藤 大宗代表取締役",
+            "shares": 4476150,
+            "type": "founder",
+            "ratio": 4.97,
+            "tekiyo": "代表取締役など"
+          },
+          {
+            "name": "トヨタ・インベンション・パート ナーズ株式会社CVC",
+            "shares": 40225004,
+            "type": "vc"
+          },
+          {
+            "name": "SBIホールディングス株式会社",
+            "shares": 32180003,
+            "type": "founder"
+          },
+          {
+            "name": "Pleiad-Minerva Japan Growth Opportunities LPVC",
+            "shares": 2050150,
+            "type": "vc",
+            "ratio": 2.28,
+            "tekiyo": "投資業(ﾌｧﾝﾄﾞ)"
+          },
+          {
+            "name": "－従業員",
+            "shares": 13723001,
+            "type": "other"
+          },
+          {
+            "name": "TT Lion Partners株式会社CVC",
+            "shares": 1206500,
+            "type": "vc",
+            "ratio": 1.34,
+            "tekiyo": "投資業(ﾌｧﾝﾄﾞ)"
+          },
+          {
+            "name": "浜渦伸次",
+            "shares": 24732650,
+            "type": "other",
+            "ratio": 27.45,
+            "tekiyo": "代表取締役社長など"
+          },
+          {
+            "name": "(株)ｵｰﾌﾟﾝﾊｳｽｸﾞﾙｰﾌﾟ",
+            "shares": 7701000,
+            "type": "other",
+            "ratio": 8.55,
+            "tekiyo": "取引先"
+          },
+          {
+            "name": "(株)ｾｺｲｱ",
+            "shares": 5567600,
+            "type": "other",
+            "ratio": 6.18,
+            "tekiyo": "投資業(ﾌｧﾝﾄﾞ)"
+          },
+          {
+            "name": "ANRI4号投組",
+            "shares": 5016000,
+            "type": "other",
+            "ratio": 5.57,
+            "tekiyo": "投資業(ﾌｧﾝﾄﾞ)"
+          },
+          {
+            "name": "ﾄﾖﾀ･ｲﾝﾍﾞﾝｼｮﾝ･ﾊﾟｰﾄﾅｰｽﾞ(株)",
+            "shares": 4022500,
+            "type": "other",
+            "ratio": 4.47,
+            "tekiyo": "投資業(ﾌｧﾝﾄﾞ)"
+          },
+          {
+            "name": "SBIﾎｰﾙﾃﾞｨﾝｸﾞｽ(株)",
+            "shares": 3218000,
+            "type": "other",
+            "ratio": 3.57,
+            "tekiyo": "特別利害関係者など"
+          },
+          {
+            "name": "匿名1",
+            "shares": 1372300,
+            "type": "other",
+            "ratio": 1.52,
+            "tekiyo": "従業員"
+          },
+          {
+            "name": "中条貴之",
+            "shares": 1182750,
+            "type": "other",
+            "ratio": 1.31,
+            "tekiyo": "特別利害関係者など"
+          },
+          {
+            "name": "匿名2",
+            "shares": 1087750,
+            "type": "other",
+            "ratio": 1.21,
+            "tekiyo": "従業員"
+          },
+          {
+            "name": "ﾆｯｾｲ・ｷｬﾋﾟﾀﾙ12号投組",
+            "shares": 1048300,
+            "type": "other",
+            "ratio": 1.16,
+            "tekiyo": "投資業(ﾌｧﾝﾄﾞ)"
+          }
+        ]
+      }
+    ],
+    "stock_options": [],
+    "notes": "auto-scraped from ipokabu.net",
+    "prospectus_url": ""
+  },
+  {
     "ticker": "669A",
     "name": "M&Aロイヤルアドバイザリー",
     "ipo_date": "2026-12-03",
@@ -1414,14 +1559,12 @@
       {
         "label": "VC・主要株主（180日）",
         "release_date": "2027-03-23",
-        "shares": 65209550,
+        "shares": 193945089,
         "holders": [
           {
             "name": "株式会社nanos代表取締役の資産管理会社",
-            "shares": 680000,
-            "type": "founder",
-            "ratio": 26.94,
-            "tekiyo": "役員らが議決権の過半数所有"
+            "shares": 68000026,
+            "type": "founder"
           },
           {
             "name": "田澤 悟郎取締役",
@@ -1430,17 +1573,13 @@
           },
           {
             "name": "毛塚 牧人代表取締役",
-            "shares": 600000,
-            "type": "founder",
-            "ratio": 23.77,
-            "tekiyo": "代表取締役社長"
+            "shares": 60000023,
+            "type": "founder"
           },
           {
             "name": "吉居 大希",
-            "shares": 200000,
-            "type": "other",
-            "ratio": 7.92,
-            "tekiyo": "新株予約権信託の受託者"
+            "shares": 2000007,
+            "type": "other"
           },
           {
             "name": "MEDIPAL Innovation投資事業有限責任組合CVC",
@@ -1459,59 +1598,18 @@
           },
           {
             "name": "三角 健二郎取締役",
-            "shares": 46500,
-            "type": "other",
-            "ratio": 1.84,
-            "tekiyo": "取締役"
+            "shares": 465001,
+            "type": "other"
           },
           {
             "name": "二階 義元取締役",
-            "shares": 36500,
-            "type": "other",
-            "ratio": 1.45,
-            "tekiyo": "取締役CTO"
+            "shares": 365001,
+            "type": "other"
           },
           {
             "name": "伊藤 愛取締役",
-            "shares": 36500,
-            "type": "other",
-            "ratio": 1.45,
-            "tekiyo": "取締役CMO"
-          },
-          {
-            "name": "田沢悟郎",
-            "shares": 602500,
-            "type": "other",
-            "ratio": 23.87,
-            "tekiyo": "専務取締役"
-          },
-          {
-            "name": "MEDIPAL Innovation投組",
-            "shares": 100000,
-            "type": "other",
-            "ratio": 3.96,
-            "tekiyo": "投資業(ﾌｧﾝﾄﾞ)"
-          },
-          {
-            "name": "FFGｽﾄﾗﾃｼﾞｰ投組第1号",
-            "shares": 100000,
-            "type": "other",
-            "ratio": 3.96,
-            "tekiyo": "投資業(ﾌｧﾝﾄﾞ)"
-          },
-          {
-            "name": "ﾒﾃﾞｨｶﾙ･ﾃﾞｰﾀ･ﾋﾞｼﾞｮﾝ(株)",
-            "shares": 50000,
-            "type": "other",
-            "ratio": 1.98,
-            "tekiyo": "資本業務提携先"
-          },
-          {
-            "name": "小倉佳浩",
-            "shares": 7520,
-            "type": "other",
-            "ratio": 0.3,
-            "tekiyo": "従業員"
+            "shares": 365001,
+            "type": "other"
           }
         ]
       }
