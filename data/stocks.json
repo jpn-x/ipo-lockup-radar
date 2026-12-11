@@ -1,5 +1,129 @@
 [
   {
+    "ticker": "674A",
+    "name": "Beyont",
+    "ipo_date": "2026-12-11",
+    "market": "東証グロース",
+    "initial_price": 2050,
+    "lockups": [
+      {
+        "label": "VC・主要株主（180日）",
+        "release_date": "2027-03-10",
+        "shares": 117867044,
+        "holders": [
+          {
+            "name": "TS Asset Management株式会社代表取締役の資産管理会社",
+            "shares": 1750000,
+            "type": "founder",
+            "ratio": 48.47,
+            "tekiyo": "役員らが議決権の過半数所有"
+          },
+          {
+            "name": "田原 眞一代表取締役社長",
+            "shares": 63170017,
+            "type": "founder"
+          },
+          {
+            "name": "小縣 信也取締役",
+            "shares": 45000012,
+            "type": "other"
+          },
+          {
+            "name": "伊澤 智也取締役",
+            "shares": 3600009,
+            "type": "other"
+          },
+          {
+            "name": "ＴＳＶ１号投資事業有限責任組合CVC",
+            "shares": 2400006,
+            "type": "vc"
+          },
+          {
+            "name": "福島 昌吾元取締役",
+            "shares": 47800,
+            "type": "other",
+            "ratio": 1.32,
+            "tekiyo": "元取締役"
+          },
+          {
+            "name": "書上 拓郎子会社の取締役",
+            "shares": 17300,
+            "type": "other",
+            "ratio": 0.48,
+            "tekiyo": "子会社の代表取締役"
+          },
+          {
+            "name": "－",
+            "shares": 65000,
+            "type": "other"
+          },
+          {
+            "name": "－",
+            "shares": 60000,
+            "type": "other"
+          },
+          {
+            "name": "－",
+            "shares": 57000,
+            "type": "other"
+          },
+          {
+            "name": "田原真一",
+            "shares": 631700,
+            "type": "other",
+            "ratio": 17.5,
+            "tekiyo": "代表取締役社長兼CEO"
+          },
+          {
+            "name": "小県信也",
+            "shares": 450000,
+            "type": "other",
+            "ratio": 12.46,
+            "tekiyo": "取締役CTO"
+          },
+          {
+            "name": "伊沢智也",
+            "shares": 360000,
+            "type": "other",
+            "ratio": 9.97,
+            "tekiyo": "取締役副社長など"
+          },
+          {
+            "name": "TSV1号投組",
+            "shares": 240000,
+            "type": "other",
+            "ratio": 6.65,
+            "tekiyo": "投資業(ﾌｧﾝﾄﾞ)"
+          },
+          {
+            "name": "匿名1",
+            "shares": 6500,
+            "type": "other",
+            "ratio": 0.18,
+            "tekiyo": "従業員"
+          },
+          {
+            "name": "匿名2",
+            "shares": 6000,
+            "type": "other",
+            "ratio": 0.17,
+            "tekiyo": "従業員"
+          },
+          {
+            "name": "匿名3",
+            "shares": 5700,
+            "type": "other",
+            "ratio": 0.16,
+            "tekiyo": "子会社の従業員"
+          }
+        ]
+      }
+    ],
+    "stock_options": [],
+    "notes": "auto-scraped from ipokabu.net",
+    "prospectus_url": ""
+  },
+  {
     "ticker": "673A",
     "name": "NOTA",
     "ipo_date": "2026-12-09",
@@ -1559,12 +1683,14 @@
       {
         "label": "VC・主要株主（180日）",
         "release_date": "2027-03-23",
-        "shares": 193945089,
+        "shares": 65209550,
         "holders": [
           {
             "name": "株式会社nanos代表取締役の資産管理会社",
-            "shares": 68000026,
-            "type": "founder"
+            "shares": 680000,
+            "type": "founder",
+            "ratio": 26.94,
+            "tekiyo": "役員らが議決権の過半数所有"
           },
           {
             "name": "田澤 悟郎取締役",
@@ -1573,13 +1699,17 @@
           },
           {
             "name": "毛塚 牧人代表取締役",
-            "shares": 60000023,
-            "type": "founder"
+            "shares": 600000,
+            "type": "founder",
+            "ratio": 23.77,
+            "tekiyo": "代表取締役社長"
           },
           {
             "name": "吉居 大希",
-            "shares": 2000007,
-            "type": "other"
+            "shares": 200000,
+            "type": "other",
+            "ratio": 7.92,
+            "tekiyo": "新株予約権信託の受託者"
           },
           {
             "name": "MEDIPAL Innovation投資事業有限責任組合CVC",
@@ -1598,18 +1728,59 @@
           },
           {
             "name": "三角 健二郎取締役",
-            "shares": 465001,
-            "type": "other"
+            "shares": 46500,
+            "type": "other",
+            "ratio": 1.84,
+            "tekiyo": "取締役"
           },
           {
             "name": "二階 義元取締役",
-            "shares": 365001,
-            "type": "other"
+            "shares": 36500,
+            "type": "other",
+            "ratio": 1.45,
+            "tekiyo": "取締役CTO"
           },
           {
             "name": "伊藤 愛取締役",
-            "shares": 365001,
-            "type": "other"
+            "shares": 36500,
+            "type": "other",
+            "ratio": 1.45,
+            "tekiyo": "取締役CMO"
+          },
+          {
+            "name": "田沢悟郎",
+            "shares": 602500,
+            "type": "other",
+            "ratio": 23.87,
+            "tekiyo": "専務取締役"
+          },
+          {
+            "name": "MEDIPAL Innovation投組",
+            "shares": 100000,
+            "type": "other",
+            "ratio": 3.96,
+            "tekiyo": "投資業(ﾌｧﾝﾄﾞ)"
+          },
+          {
+            "name": "FFGｽﾄﾗﾃｼﾞｰ投組第1号",
+            "shares": 100000,
+            "type": "other",
+            "ratio": 3.96,
+            "tekiyo": "投資業(ﾌｧﾝﾄﾞ)"
+          },
+          {
+            "name": "ﾒﾃﾞｨｶﾙ･ﾃﾞｰﾀ･ﾋﾞｼﾞｮﾝ(株)",
+            "shares": 50000,
+            "type": "other",
+            "ratio": 1.98,
+            "tekiyo": "資本業務提携先"
+          },
+          {
+            "name": "小倉佳浩",
+            "shares": 7520,
+            "type": "other",
+            "ratio": 0.3,
+            "tekiyo": "従業員"
           }
         ]
       }
