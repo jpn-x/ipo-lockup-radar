@@ -1,5 +1,129 @@
 [
   {
+    "ticker": "5840",
+    "name": "日本総険",
+    "ipo_date": "2026-12-14",
+    "market": "東証グロース",
+    "initial_price": 550,
+    "lockups": [
+      {
+        "label": "VC・主要株主（180日）",
+        "release_date": "2027-03-13",
+        "shares": 93782481,
+        "holders": [
+          {
+            "name": "葛石 智代表取締役社長",
+            "shares": 50140037,
+            "type": "founder"
+          },
+          {
+            "name": "葛石 真士",
+            "shares": 20200015,
+            "type": "other"
+          },
+          {
+            "name": "葛石 晋三",
+            "shares": 20200015,
+            "type": "other"
+          },
+          {
+            "name": "日本アジア投資株式会社VC",
+            "shares": 858006,
+            "type": "vc"
+          },
+          {
+            "name": "K＆Pパートナーズ1号投資事業有限責任組合VC",
+            "shares": 600004,
+            "type": "vc"
+          },
+          {
+            "name": "K＆Pパートナーズ2号投資事業有限責任組合VC",
+            "shares": 460003,
+            "type": "vc"
+          },
+          {
+            "name": "上村 龍文",
+            "shares": 40000,
+            "type": "other",
+            "ratio": 3.0,
+            "tekiyo": "特別利害関係者など"
+          },
+          {
+            "name": "神原 正晶",
+            "shares": 20000,
+            "type": "other",
+            "ratio": 1.5,
+            "tekiyo": "元取締役"
+          },
+          {
+            "name": "米津 健一",
+            "shares": 20000,
+            "type": "other",
+            "ratio": 1.5,
+            "tekiyo": "特別利害関係者など"
+          },
+          {
+            "name": "葛石 朋子",
+            "shares": 140001,
+            "type": "other"
+          },
+          {
+            "name": "葛&#917760;石智",
+            "shares": 501400,
+            "type": "other",
+            "ratio": 37.7,
+            "tekiyo": "代表取締役社長"
+          },
+          {
+            "name": "葛&#917760;石真士",
+            "shares": 202000,
+            "type": "other",
+            "ratio": 15.2,
+            "tekiyo": "代表取締役の血族"
+          },
+          {
+            "name": "葛&#917760;石晋三",
+            "shares": 202000,
+            "type": "other",
+            "ratio": 15.2,
+            "tekiyo": "取締役副社長、代表取締役の二男"
+          },
+          {
+            "name": "日本ｱｼﾞｱ投資(株)",
+            "shares": 79000,
+            "type": "other",
+            "ratio": 5.9,
+            "tekiyo": "投資業(ﾌｧﾝﾄﾞ)"
+          },
+          {
+            "name": "K&Pﾊﾟｰﾄﾅｰｽﾞ1号投組",
+            "shares": 60000,
+            "type": "other",
+            "ratio": 4.5,
+            "tekiyo": "投資業(ﾌｧﾝﾄﾞ)"
+          },
+          {
+            "name": "K&Pﾊﾟｰﾄﾅｰｽﾞ2号投組",
+            "shares": 46000,
+            "type": "other",
+            "ratio": 3.5,
+            "tekiyo": "投資業(ﾌｧﾝﾄﾞ)"
+          },
+          {
+            "name": "葛&#917760;石朋子",
+            "shares": 14000,
+            "type": "other",
+            "ratio": 1.1,
+            "tekiyo": "代表取締役の配偶者"
+          }
+        ]
+      }
+    ],
+    "stock_options": [],
+    "notes": "auto-scraped from ipokabu.net",
+    "prospectus_url": ""
+  },
+  {
     "ticker": "674A",
     "name": "Beyont",
     "ipo_date": "2026-12-11",
