@@ -1,5 +1,114 @@
 [
   {
+    "ticker": "676A",
+    "name": "スマートニュース",
+    "ipo_date": "2026-12-15",
+    "market": "東証グロース",
+    "initial_price": 1400,
+    "lockups": [
+      {
+        "label": "VC・主要株主（180日）",
+        "release_date": "2027-06-12",
+        "shares": 74931913,
+        "holders": [
+          {
+            "name": "鈴木 健取締役会長",
+            "shares": 6375000,
+            "type": "other",
+            "ratio": 18.03,
+            "tekiyo": "取締役会長"
+          },
+          {
+            "name": "浜本 階生代表取締役社長",
+            "shares": 6230000,
+            "type": "founder",
+            "ratio": 17.62,
+            "tekiyo": "代表取締役社長"
+          },
+          {
+            "name": "JIC ベンチャー・グロース・ファンド１号投資事業有限責任組合VC",
+            "shares": 20000005,
+            "type": "vc"
+          },
+          {
+            "name": "グロービス４号ファンド投資事業有限責任組合VC",
+            "shares": 14708104,
+            "type": "vc"
+          },
+          {
+            "name": "川田 尚吾",
+            "shares": 1385600,
+            "type": "other",
+            "ratio": 3.92,
+            "tekiyo": "特別利害関係者など"
+          },
+          {
+            "name": "ATOMICO III, L.P.VC",
+            "shares": 1236000,
+            "type": "vc",
+            "ratio": 3.5,
+            "tekiyo": "投資業(ﾌｧﾝﾄﾞ)"
+          },
+          {
+            "name": "山田 進太郎",
+            "shares": 1155000,
+            "type": "other",
+            "ratio": 3.27,
+            "tekiyo": "特別利害関係者など"
+          },
+          {
+            "name": "グリーキャピタルマネジメント株式会社CVC",
+            "shares": 10000002,
+            "type": "vc"
+          },
+          {
+            "name": "Globis Fund IV, L.P.VC",
+            "shares": 857390,
+            "type": "vc",
+            "ratio": 2.43,
+            "tekiyo": "投資業(ﾌｧﾝﾄﾞ)"
+          },
+          {
+            "name": "Princeville Global Smart Media Investments LtdVC",
+            "shares": 7740002,
+            "type": "vc"
+          },
+          {
+            "name": "JIC ﾍﾞﾝﾁｬｰ･ｸﾞﾛｰｽ･ﾌｧﾝﾄﾞ1号投組",
+            "shares": 2000000,
+            "type": "other",
+            "ratio": 5.66,
+            "tekiyo": "投資業(ﾌｧﾝﾄﾞ)"
+          },
+          {
+            "name": "ｸﾞﾛｰﾋﾞｽ4号ﾌｧﾝﾄﾞ投組",
+            "shares": 1470810,
+            "type": "other",
+            "ratio": 4.16,
+            "tekiyo": "投資業(ﾌｧﾝﾄﾞ)"
+          },
+          {
+            "name": "ｸﾞﾘｰｷｬﾋﾟﾀﾙﾏﾈｼﾞﾒﾝﾄ(株)",
+            "shares": 1000000,
+            "type": "other",
+            "ratio": 2.83,
+            "tekiyo": "投資業(ﾌｧﾝﾄﾞ)"
+          },
+          {
+            "name": "Princeville Global SM Inv Ltd",
+            "shares": 774000,
+            "type": "other",
+            "ratio": 2.19,
+            "tekiyo": "投資業(ﾌｧﾝﾄﾞ)"
+          }
+        ]
+      }
+    ],
+    "stock_options": [],
+    "notes": "auto-scraped from ipokabu.net",
+    "prospectus_url": ""
+  },
+  {
     "ticker": "5840",
     "name": "日本総険",
     "ipo_date": "2026-12-14",
