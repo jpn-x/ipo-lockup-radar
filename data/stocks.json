@@ -1,5 +1,261 @@
 [
   {
+    "ticker": "680A",
+    "name": "パイフォトニクス",
+    "ipo_date": "2026-12-17",
+    "market": "東証グロース",
+    "initial_price": 1010,
+    "lockups": [
+      {
+        "label": "VC・主要株主（180日）",
+        "release_date": "2027-06-14",
+        "shares": 167390076,
+        "holders": [
+          {
+            "name": "株式会社ホロライト代表取締役の資産管理会社",
+            "shares": 157000052,
+            "type": "founder"
+          },
+          {
+            "name": "池田 貴裕代表取締役",
+            "shares": 300000,
+            "type": "founder",
+            "ratio": 10.01,
+            "tekiyo": "代表取締役"
+          },
+          {
+            "name": "学校法人光産業創成大学院大学",
+            "shares": 2500008,
+            "type": "other"
+          },
+          {
+            "name": "株式会社フォウス",
+            "shares": 2500008,
+            "type": "other"
+          },
+          {
+            "name": "日本テクノロジーベンチャーパートナーズ Y１号投資事業組合VC",
+            "shares": 2500008,
+            "type": "vc"
+          },
+          {
+            "name": "小池 隆",
+            "shares": 100000,
+            "type": "other",
+            "ratio": 3.34,
+            "tekiyo": "特別利害関係者など"
+          },
+          {
+            "name": "片岡 卓治",
+            "shares": 30000,
+            "type": "other",
+            "ratio": 1.0,
+            "tekiyo": "特別利害関係者など"
+          },
+          {
+            "name": "袴田 尚夫",
+            "shares": 30000,
+            "type": "other",
+            "ratio": 1.0,
+            "tekiyo": "特別利害関係者など"
+          },
+          {
+            "name": "増田 篤浩執行役員",
+            "shares": 30000,
+            "type": "other",
+            "ratio": 1.0,
+            "tekiyo": "元取締役(現執行役員)"
+          },
+          {
+            "name": "長岡 賢一",
+            "shares": 20000,
+            "type": "other",
+            "ratio": 0.67,
+            "tekiyo": "特別利害関係者など"
+          },
+          {
+            "name": "(株)ﾎﾛﾗｲﾄ",
+            "shares": 1570000,
+            "type": "other",
+            "ratio": 52.39,
+            "tekiyo": "役員らが議決権の過半数所有"
+          },
+          {
+            "name": "(学)光産業創成大学院大学",
+            "shares": 250000,
+            "type": "other",
+            "ratio": 8.34,
+            "tekiyo": "特別利害関係者など"
+          },
+          {
+            "name": "(株)ﾌｫｳｽ",
+            "shares": 250000,
+            "type": "other",
+            "ratio": 8.34,
+            "tekiyo": "特別利害関係者など"
+          },
+          {
+            "name": "日本ﾃｸﾉﾛｼﾞｰﾍﾞﾝﾁｬｰﾊﾟｰﾄﾅｰｽﾞY1号",
+            "shares": 250000,
+            "type": "other",
+            "ratio": 8.34,
+            "tekiyo": "投資業(ﾌｧﾝﾄﾞ)"
+          },
+          {
+            "name": "豊田合成(株)",
+            "shares": 20000,
+            "type": "other",
+            "ratio": 0.67,
+            "tekiyo": "取引先"
+          },
+          {
+            "name": "稲垣忍",
+            "shares": 20000,
+            "type": "other",
+            "ratio": 0.67,
+            "tekiyo": "元取締役(現執行役員)"
+          },
+          {
+            "name": "匿名",
+            "shares": 20000,
+            "type": "other",
+            "ratio": 0.67,
+            "tekiyo": "従業員"
+          }
+        ]
+      }
+    ],
+    "stock_options": [],
+    "notes": "auto-scraped from ipokabu.net",
+    "prospectus_url": ""
+  },
+  {
+    "ticker": "677A",
+    "name": "FOLIO HD",
+    "ipo_date": "2026-12-17",
+    "market": "東証グロース",
+    "initial_price": 780,
+    "lockups": [
+      {
+        "label": "VC・主要株主（180日）",
+        "release_date": "2027-03-16",
+        "shares": 4924839181,
+        "holders": [
+          {
+            "name": "SBIFS合同会社親会社",
+            "shares": 4000580064,
+            "type": "other"
+          },
+          {
+            "name": "LINEヤフー株式会社",
+            "shares": 821850013,
+            "type": "other"
+          },
+          {
+            "name": "株式会社岡三証券グループ",
+            "shares": 23476003,
+            "type": "corporate"
+          },
+          {
+            "name": "株式会社愛媛銀行",
+            "shares": 1800000,
+            "type": "corporate",
+            "ratio": 2.9,
+            "tekiyo": "取引先"
+          },
+          {
+            "name": "甲斐 真一郎代表取締役",
+            "shares": 1453800,
+            "type": "founder",
+            "ratio": 2.34,
+            "tekiyo": "代表取締役社長兼CEOなど"
+          },
+          {
+            "name": "ジー・エス・グロース・インベストメント合同会社",
+            "shares": 11738001,
+            "type": "other"
+          },
+          {
+            "name": "A-FundⅡ,L.P.VC",
+            "shares": 5344000,
+            "type": "vc"
+          },
+          {
+            "name": "電通ベンチャーズ1号グローバルファンド",
+            "shares": 4695000,
+            "type": "vc"
+          },
+          {
+            "name": "三井物産株式会社",
+            "shares": 411500,
+            "type": "other",
+            "ratio": 0.66,
+            "tekiyo": "特別利害関係者など"
+          },
+          {
+            "name": "四元 盛文取締役",
+            "shares": 400000,
+            "type": "other",
+            "ratio": 0.64,
+            "tekiyo": "取締役COOなど"
+          },
+          {
+            "name": "SBIFS(同)",
+            "shares": 40005800,
+            "type": "other",
+            "ratio": 64.35,
+            "tekiyo": "親会社"
+          },
+          {
+            "name": "LINEﾔﾌｰ(株)",
+            "shares": 8218500,
+            "type": "other",
+            "ratio": 13.22,
+            "tekiyo": "特別利害関係者など"
+          },
+          {
+            "name": "(株)岡三証券ｸﾞﾙｰﾌﾟ",
+            "shares": 2347600,
+            "type": "corporate",
+            "ratio": 3.78,
+            "tekiyo": "取引先、金融商品取引業者の資本的関係会社"
+          },
+          {
+            "name": "GSｸﾞﾛｰｽ･ｲﾝﾍﾞｽﾄﾒﾝﾄ(同)",
+            "shares": 1173800,
+            "type": "other",
+            "ratio": 1.89,
+            "tekiyo": "投資業(ﾌｧﾝﾄﾞ)"
+          },
+          {
+            "name": "A-FundII,L.P.",
+            "shares": 534400,
+            "type": "vc",
+            "ratio": 0.86,
+            "tekiyo": "投資業(ﾌｧﾝﾄﾞ)"
+          },
+          {
+            "name": "電通ﾍﾞﾝﾁｬｰｽﾞ1号ｸﾞﾛﾊﾞﾙF",
+            "shares": 469500,
+            "type": "other",
+            "ratio": 0.76,
+            "tekiyo": "投資業(ﾌｧﾝﾄﾞ)"
+          },
+          {
+            "name": "SBI Ventures Two(株)",
+            "shares": 341200,
+            "type": "vc",
+            "ratio": 0.55,
+            "tekiyo": "投資業(ﾌｧﾝﾄﾞ)"
+          }
+        ]
+      }
+    ],
+    "stock_options": [],
+    "notes": "auto-scraped from ipokabu.net",
+    "prospectus_url": ""
+  },
+  {
     "ticker": "676A",
     "name": "スマートニュース",
     "ipo_date": "2026-12-15",
@@ -1373,7 +1629,7 @@
       {
         "label": "VC・主要株主（180日）",
         "release_date": "2027-05-02",
-        "shares": 1025150773,
+        "shares": 775518923,
         "holders": [
           {
             "name": "イ・チャンス代表取締役",
@@ -1382,23 +1638,31 @@
           },
           {
             "name": "Atinum Growth Fund 2020VC",
-            "shares": 224315111,
-            "type": "vc"
+            "shares": 2243151,
+            "type": "vc",
+            "ratio": 11.09,
+            "tekiyo": "投資業(ﾌｧﾝﾄﾞ)"
           },
           {
             "name": "KDDI Open Innovation Fund3号CVC",
-            "shares": 10457745,
-            "type": "vc"
+            "shares": 1045774,
+            "type": "vc",
+            "ratio": 5.17,
+            "tekiyo": "投資業(ﾌｧﾝﾄﾞ)"
           },
           {
             "name": "Intervest Deep-Tech FundVC",
-            "shares": 9887784,
-            "type": "vc"
+            "shares": 988778,
+            "type": "vc",
+            "ratio": 4.89,
+            "tekiyo": "投資業(ﾌｧﾝﾄﾞ)"
           },
           {
             "name": "佐藤 康雄取締役",
-            "shares": 9680004,
-            "type": "other"
+            "shares": 968000,
+            "type": "other",
+            "ratio": 4.79,
+            "tekiyo": "取締役"
           },
           {
             "name": "Sparklabs Ventures Ignition Fund, LPVC",
@@ -1407,8 +1671,10 @@
           },
           {
             "name": "Murex Wave No.3 FundVC",
-            "shares": 6331973,
-            "type": "vc"
+            "shares": 633197,
+            "type": "vc",
+            "ratio": 3.13,
+            "tekiyo": "投資業(ﾌｧﾝﾄﾞ)"
           },
           {
             "name": "SK TELECOM INNOVATION FUND, L.PCVC",
@@ -1422,8 +1688,38 @@
           },
           {
             "name": "KDDI Open Innovation Fund2号CVC",
-            "shares": 4649962,
-            "type": "vc"
+            "shares": 464996,
+            "type": "vc",
+            "ratio": 2.3,
+            "tekiyo": "投資業(ﾌｧﾝﾄﾞ)"
+          },
+          {
+            "name": "ｲ･ﾁｬﾝｽ",
+            "shares": 7403998,
+            "type": "other",
+            "ratio": 36.61,
+            "tekiyo": "代表取締役"
+          },
+          {
+            "name": "Sparklabs Ignition Fund, LP",
+            "shares": 759857,
+            "type": "other",
+            "ratio": 3.76,
+            "tekiyo": "投資業(ﾌｧﾝﾄﾞ)"
+          },
+          {
+            "name": "SK TELECOM INNOVATION F, L.P.",
+            "shares": 622190,
+            "type": "vc",
+            "ratio": 3.08,
+            "tekiyo": "投資業(ﾌｧﾝﾄﾞ)"
+          },
+          {
+            "name": "SK Naver-Stonebridge Rising",
+            "shares": 560788,
+            "type": "other",
+            "ratio": 2.77,
+            "tekiyo": "投資業(ﾌｧﾝﾄﾞ)"
           }
         ]
       }
