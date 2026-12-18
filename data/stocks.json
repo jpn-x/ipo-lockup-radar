@@ -1,5 +1,374 @@
 [
   {
+    "ticker": "710A",
+    "name": "GROWTH VERSE",
+    "ipo_date": "2026-12-18",
+    "market": "東証グロース",
+    "initial_price": 1890,
+    "lockups": [
+      {
+        "label": "VC・主要株主（180日）",
+        "release_date": "2027-06-15",
+        "shares": 242770838,
+        "holders": [
+          {
+            "name": "吉村英毅・ミダスC有限責任事業組合PE",
+            "shares": 158010826,
+            "type": "vc"
+          },
+          {
+            "name": "ミダスキャピタルGVファンド有限責任事業組合PE",
+            "shares": 62549410,
+            "type": "vc"
+          },
+          {
+            "name": "ＫＵＲＯＫＡＷＡ ＺＡＡＧ有限責任事業組合",
+            "shares": 5638479,
+            "type": "vc"
+          },
+          {
+            "name": "ミダス第２号投資事業有限責任組合PE",
+            "shares": 3758986,
+            "type": "vc"
+          },
+          {
+            "name": "森 正行執行役員",
+            "shares": 2774274,
+            "type": "other"
+          },
+          {
+            "name": "丹羽トラスト株式会社",
+            "shares": 2268753,
+            "type": "other"
+          },
+          {
+            "name": "株式会社ipoca",
+            "shares": 2256783,
+            "type": "other"
+          },
+          {
+            "name": "渡部 知博代表取締役社長",
+            "shares": 2180003,
+            "type": "founder"
+          },
+          {
+            "name": "BIPROGY株式会社",
+            "shares": 1666662,
+            "type": "other"
+          },
+          {
+            "name": "NBジャパン・アセンダント・クロスオーバー株式ファンド1号投資事業有限責任組合投資ファンド",
+            "shares": 1666662,
+            "type": "vc"
+          }
+        ]
+      }
+    ],
+    "stock_options": [],
+    "notes": "auto-scraped from ipokabu.net",
+    "prospectus_url": ""
+  },
+  {
+    "ticker": "686A",
+    "name": "IG HD",
+    "ipo_date": "2026-12-18",
+    "market": "東証スタンダード",
+    "initial_price": 3470,
+    "lockups": [
+      {
+        "label": "VC・主要株主（180日）",
+        "release_date": "2027-06-15",
+        "shares": 140417897,
+        "holders": [
+          {
+            "name": "JBCCホールディングス株式会社",
+            "shares": 45000018,
+            "type": "founder"
+          },
+          {
+            "name": "株式会社テラスカイ",
+            "shares": 45000018,
+            "type": "other"
+          },
+          {
+            "name": "NDIソリューションズ株式会社",
+            "shares": 45000018,
+            "type": "other"
+          },
+          {
+            "name": "矢花 達也代表取締役社長",
+            "shares": 247800,
+            "type": "founder",
+            "ratio": 10.42,
+            "tekiyo": "代表取締役社長"
+          },
+          {
+            "name": "みずほ事業承継ファンド第２号投資事業有限責任組合PE",
+            "shares": 909123,
+            "type": "vc"
+          },
+          {
+            "name": "兼松エレクトロニクス株式会社",
+            "shares": 600002,
+            "type": "other"
+          },
+          {
+            "name": "株式会社ラック",
+            "shares": 600002,
+            "type": "other"
+          },
+          {
+            "name": "株式会社アルゴグラフィックス",
+            "shares": 600002,
+            "type": "other"
+          },
+          {
+            "name": "田中電機工業株式会社",
+            "shares": 60000,
+            "type": "corporate",
+            "ratio": 2.52,
+            "tekiyo": "特別利害関係者など"
+          },
+          {
+            "name": "ベル・データ株式会社",
+            "shares": 600002,
+            "type": "other"
+          },
+          {
+            "name": "JBCCﾎｰﾙﾃﾞｨﾝｸﾞｽ(株)",
+            "shares": 450000,
+            "type": "other",
+            "ratio": 18.92,
+            "tekiyo": "取引先、元親会社"
+          },
+          {
+            "name": "(株)ﾃﾗｽｶｲ",
+            "shares": 450000,
+            "type": "other",
+            "ratio": 18.92,
+            "tekiyo": "取引先"
+          },
+          {
+            "name": "NDIｿﾘｭｰｼｮﾝｽﾞ(株)",
+            "shares": 450000,
+            "type": "other",
+            "ratio": 18.92,
+            "tekiyo": "取引先"
+          },
+          {
+            "name": "みずほ事業承継ﾌｧﾝﾄﾞ第2号投組",
+            "shares": 90912,
+            "type": "other",
+            "ratio": 3.82,
+            "tekiyo": "投資業(ﾌｧﾝﾄﾞ)"
+          },
+          {
+            "name": "兼松ｴﾚｸﾄﾛﾆｸｽ(株)",
+            "shares": 60000,
+            "type": "other",
+            "ratio": 2.52,
+            "tekiyo": "事業の譲り受け元"
+          },
+          {
+            "name": "(株)ﾗｯｸ",
+            "shares": 60000,
+            "type": "other",
+            "ratio": 2.52,
+            "tekiyo": "特別利害関係者など"
+          },
+          {
+            "name": "(株)ｱﾙｺﾞｸﾞﾗﾌｨｯｸｽ",
+            "shares": 60000,
+            "type": "other",
+            "ratio": 2.52,
+            "tekiyo": "特別利害関係者など"
+          },
+          {
+            "name": "ﾍﾞﾙ･ﾃﾞｰﾀ(株)",
+            "shares": 60000,
+            "type": "other",
+            "ratio": 2.52,
+            "tekiyo": "特別利害関係者など"
+          },
+          {
+            "name": "石黒和義",
+            "shares": 60000,
+            "type": "other",
+            "ratio": 2.52,
+            "tekiyo": "特別利害関係者など"
+          },
+          {
+            "name": "大池宣行",
+            "shares": 60000,
+            "type": "other",
+            "ratio": 2.52,
+            "tekiyo": "特別利害関係者など"
+          }
+        ]
+      }
+    ],
+    "stock_options": [],
+    "notes": "auto-scraped from ipokabu.net",
+    "prospectus_url": ""
+  },
+  {
+    "ticker": "688A",
+    "name": "コネクティ",
+    "ipo_date": "2026-12-18",
+    "market": "東証グロース",
+    "initial_price": 1620,
+    "lockups": [
+      {
+        "label": "VC・主要株主（180日）",
+        "release_date": "2027-06-15",
+        "shares": 92739949,
+        "holders": [
+          {
+            "name": "J-GIA2号投資事業有限責任組合PE",
+            "shares": 88749450,
+            "type": "vc"
+          },
+          {
+            "name": "服部 恭之代表取締役",
+            "shares": 589500,
+            "type": "founder",
+            "ratio": 33.87,
+            "tekiyo": "代表取締役社長"
+          },
+          {
+            "name": "JGⅡ(Cayman),L.P.PE",
+            "shares": 1029995,
+            "type": "vc"
+          },
+          {
+            "name": "－従業員",
+            "shares": 477002,
+            "type": "other"
+          },
+          {
+            "name": "久保田 朱美取締役",
+            "shares": 295001,
+            "type": "other"
+          },
+          {
+            "name": "－従業員",
+            "shares": 295001,
+            "type": "other"
+          },
+          {
+            "name": "美濃 和男",
+            "shares": 10007,
+            "type": "other",
+            "ratio": 0.57,
+            "tekiyo": "元親会社の代表取締役社長"
+          },
+          {
+            "name": "－従業員",
+            "shares": 69000,
+            "type": "other"
+          },
+          {
+            "name": "－従業員",
+            "shares": 69000,
+            "type": "other"
+          },
+          {
+            "name": "－従業員",
+            "shares": 30000,
+            "type": "other"
+          },
+          {
+            "name": "J-GIA2号投組(J-LPS)",
+            "shares": 887494,
+            "type": "other",
+            "ratio": 50.99,
+            "tekiyo": "投資業(ﾌｧﾝﾄﾞ)"
+          },
+          {
+            "name": "JGII(Cayman),L.P.(C-LPS)",
+            "shares": 102999,
+            "type": "vc",
+            "ratio": 5.92,
+            "tekiyo": "投資業(ﾌｧﾝﾄﾞ)"
+          },
+          {
+            "name": "匿名1",
+            "shares": 47700,
+            "type": "other",
+            "ratio": 2.74,
+            "tekiyo": "従業員"
+          },
+          {
+            "name": "久保田（岡）朱美",
+            "shares": 29500,
+            "type": "other",
+            "ratio": 1.69,
+            "tekiyo": "取締役執行役員"
+          },
+          {
+            "name": "匿名2",
+            "shares": 29500,
+            "type": "other",
+            "ratio": 1.69,
+            "tekiyo": "従業員"
+          },
+          {
+            "name": "匿名3",
+            "shares": 6900,
+            "type": "other",
+            "ratio": 0.4,
+            "tekiyo": "従業員"
+          },
+          {
+            "name": "匿名4",
+            "shares": 6900,
+            "type": "other",
+            "ratio": 0.4,
+            "tekiyo": "従業員"
+          },
+          {
+            "name": "匿名5",
+            "shares": 3000,
+            "type": "other",
+            "ratio": 0.17,
+            "tekiyo": "従業員"
+          },
+          {
+            "name": "匿名6",
+            "shares": 3000,
+            "type": "other",
+            "ratio": 0.17,
+            "tekiyo": "従業員"
+          },
+          {
+            "name": "匿名7",
+            "shares": 3000,
+            "type": "other",
+            "ratio": 0.17,
+            "tekiyo": "従業員"
+          },
+          {
+            "name": "匿名8",
+            "shares": 3000,
+            "type": "other",
+            "ratio": 0.17,
+            "tekiyo": "従業員"
+          },
+          {
+            "name": "匿名9",
+            "shares": 3000,
+            "type": "other",
+            "ratio": 0.17,
+            "tekiyo": "従業員"
+          }
+        ]
+      }
+    ],
+    "stock_options": [],
+    "notes": "auto-scraped from ipokabu.net",
+    "prospectus_url": ""
+  },
+  {
     "ticker": "680A",
     "name": "パイフォトニクス",
     "ipo_date": "2026-12-17",
@@ -3126,7 +3495,7 @@
       {
         "label": "VC・主要株主（360日）",
         "release_date": "2026-12-09",
-        "shares": 293011179,
+        "shares": 287611171,
         "holders": [
           {
             "name": "渡邉 瞬代表取締役",
@@ -3175,73 +3544,8 @@
           },
           {
             "name": "鈴与株式会社",
-            "shares": 264670,
-            "type": "other",
-            "ratio": 2.51,
-            "tekiyo": "特別利害関係者など"
-          },
-          {
-            "name": "渡辺瞬",
-            "shares": 2301600,
-            "type": "other",
-            "ratio": 21.85,
-            "tekiyo": "代表取締役CEO"
-          },
-          {
-            "name": "JICﾍﾞﾝﾁｬｰ･ｸﾞﾛｰｽ･ﾌｧﾝﾄﾞ1号投組",
-            "shares": 1049580,
-            "type": "other",
-            "ratio": 9.97,
-            "tekiyo": "投資業(ﾌｧﾝﾄﾞ)"
-          },
-          {
-            "name": "IF Growth Opportunity F I,L.P.",
-            "shares": 896910,
-            "type": "vc",
-            "ratio": 8.52,
-            "tekiyo": "投資業(ﾌｧﾝﾄﾞ)"
-          },
-          {
-            "name": "ﾆｯｾｲ･ｷｬﾋﾟﾀﾙ7号投組",
-            "shares": 877310,
-            "type": "other",
-            "ratio": 8.33,
-            "tekiyo": "投資業(ﾌｧﾝﾄﾞ)"
-          },
-          {
-            "name": "ﾆｯｾｲ･ｷｬﾋﾟﾀﾙ11号投組",
-            "shares": 744240,
-            "type": "other",
-            "ratio": 7.07,
-            "tekiyo": "投資業(ﾌｧﾝﾄﾞ)"
-          },
-          {
-            "name": "ﾆｯｾｲ･ｷｬﾋﾟﾀﾙ9号投組",
-            "shares": 646450,
-            "type": "other",
-            "ratio": 6.14,
-            "tekiyo": "投資業(ﾌｧﾝﾄﾞ)"
-          },
-          {
-            "name": "ｲﾝｷｭﾍﾞｲﾄﾌｧﾝﾄﾞ2号投組",
-            "shares": 552370,
-            "type": "other",
-            "ratio": 5.24,
-            "tekiyo": "投資業(ﾌｧﾝﾄﾞ)"
-          },
-          {
-            "name": "ｷﾕｰﾋﾟｰ(株)",
-            "shares": 408240,
-            "type": "other",
-            "ratio": 3.88,
-            "tekiyo": "資本提携先"
-          },
-          {
-            "name": "あおぞらHYBRID3号投組",
-            "shares": 305340,
-            "type": "other",
-            "ratio": 2.9,
-            "tekiyo": "投資業(ﾌｧﾝﾄﾞ)"
+            "shares": 2646702,
+            "type": "other"
           }
         ]
       }
