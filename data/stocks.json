@@ -278,7 +278,7 @@
       {
         "label": "VC・主要株主（180日）",
         "release_date": "2027-06-15",
-        "shares": 150064552,
+        "shares": 92739949,
         "holders": [
           {
             "name": "J-GIA2号投資事業有限責任組合PE",
@@ -287,8 +287,10 @@
           },
           {
             "name": "服部 恭之代表取締役",
-            "shares": 58950033,
-            "type": "founder"
+            "shares": 589500,
+            "type": "founder",
+            "ratio": 33.87,
+            "tekiyo": "代表取締役社長"
           },
           {
             "name": "JGⅡ(Cayman),L.P.PE",
@@ -312,8 +314,10 @@
           },
           {
             "name": "美濃 和男",
-            "shares": 100070,
-            "type": "other"
+            "shares": 10007,
+            "type": "other",
+            "ratio": 0.57,
+            "tekiyo": "元親会社の代表取締役社長"
           },
           {
             "name": "－従業員",
@@ -329,6 +333,90 @@
             "name": "－従業員",
             "shares": 30000,
             "type": "other"
+          },
+          {
+            "name": "J-GIA2号投組(J-LPS)",
+            "shares": 887494,
+            "type": "other",
+            "ratio": 50.99,
+            "tekiyo": "投資業(ﾌｧﾝﾄﾞ)"
+          },
+          {
+            "name": "JGII(Cayman),L.P.(C-LPS)",
+            "shares": 102999,
+            "type": "vc",
+            "ratio": 5.92,
+            "tekiyo": "投資業(ﾌｧﾝﾄﾞ)"
+          },
+          {
+            "name": "匿名1",
+            "shares": 47700,
+            "type": "other",
+            "ratio": 2.74,
+            "tekiyo": "従業員"
+          },
+          {
+            "name": "久保田（岡）朱美",
+            "shares": 29500,
+            "type": "other",
+            "ratio": 1.69,
+            "tekiyo": "取締役執行役員"
+          },
+          {
+            "name": "匿名2",
+            "shares": 29500,
+            "type": "other",
+            "ratio": 1.69,
+            "tekiyo": "従業員"
+          },
+          {
+            "name": "匿名3",
+            "shares": 6900,
+            "type": "other",
+            "ratio": 0.4,
+            "tekiyo": "従業員"
+          },
+          {
+            "name": "匿名4",
+            "shares": 6900,
+            "type": "other",
+            "ratio": 0.4,
+            "tekiyo": "従業員"
+          },
+          {
+            "name": "匿名5",
+            "shares": 3000,
+            "type": "other",
+            "ratio": 0.17,
+            "tekiyo": "従業員"
+          },
+          {
+            "name": "匿名6",
+            "shares": 3000,
+            "type": "other",
+            "ratio": 0.17,
+            "tekiyo": "従業員"
+          },
+          {
+            "name": "匿名7",
+            "shares": 3000,
+            "type": "other",
+            "ratio": 0.17,
+            "tekiyo": "従業員"
+          },
+          {
+            "name": "匿名8",
+            "shares": 3000,
+            "type": "other",
+            "ratio": 0.17,
+            "tekiyo": "従業員"
+          },
+          {
+            "name": "匿名9",
+            "shares": 3000,
+            "type": "other",
+            "ratio": 0.17,
+            "tekiyo": "従業員"
           }
         ]
       }
