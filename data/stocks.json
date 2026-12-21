@@ -1,5 +1,151 @@
 [
   {
+    "ticker": "249A",
+    "name": "ヒューマンアジャスト",
+    "ipo_date": "2026-12-21",
+    "market": "東証グロース",
+    "initial_price": 660,
+    "lockups": [
+      {
+        "label": "VC・主要株主（180日）",
+        "release_date": "2027-06-18",
+        "shares": 1500000,
+        "holders": [
+          {
+            "name": "根岸 靖",
+            "shares": 1499000,
+            "type": "other",
+            "ratio": 99.93,
+            "tekiyo": "代表取締役社長"
+          },
+          {
+            "name": "上田 宗則",
+            "shares": 500,
+            "type": "other",
+            "ratio": 0.03,
+            "tekiyo": "特別利害関係者など"
+          },
+          {
+            "name": "キャロットキャピタル株式会社",
+            "shares": 500,
+            "type": "vc",
+            "ratio": 0.03,
+            "tekiyo": "投資業(ﾌｧﾝﾄﾞ)"
+          }
+        ]
+      }
+    ],
+    "stock_options": [],
+    "notes": "auto-scraped from ipokabu.net",
+    "prospectus_url": ""
+  },
+  {
+    "ticker": "687A",
+    "name": "コスモルート",
+    "ipo_date": "2026-12-21",
+    "market": "東証スタンダード",
+    "initial_price": 660,
+    "lockups": [
+      {
+        "label": "主要株主（180日）",
+        "release_date": "2027-06-18",
+        "shares": 1551604,
+        "holders": [
+          {
+            "name": "前田 直己元取締役",
+            "shares": 224400,
+            "type": "other",
+            "ratio": 18.82,
+            "tekiyo": "元取締役、創業者"
+          },
+          {
+            "name": "前田 真里",
+            "shares": 182000,
+            "type": "other",
+            "ratio": 15.27,
+            "tekiyo": "元監査役"
+          },
+          {
+            "name": "前田 恭兵",
+            "shares": 180000,
+            "type": "other",
+            "ratio": 15.1,
+            "tekiyo": "特別利害関係者など"
+          },
+          {
+            "name": "安藤 智美",
+            "shares": 180000,
+            "type": "other",
+            "ratio": 15.1,
+            "tekiyo": "特別利害関係者など"
+          },
+          {
+            "name": "島本 鉄弥代表取締役社長",
+            "shares": 82000,
+            "type": "founder",
+            "ratio": 6.88,
+            "tekiyo": "代表取締役社長"
+          },
+          {
+            "name": "袴田 勝宏取締役",
+            "shares": 74000,
+            "type": "other",
+            "ratio": 6.21,
+            "tekiyo": "常務取締役"
+          },
+          {
+            "name": "高橋 洋一取締役",
+            "shares": 69200,
+            "type": "other",
+            "ratio": 5.8,
+            "tekiyo": "取締役副社長"
+          },
+          {
+            "name": "－血族",
+            "shares": 250002,
+            "type": "other"
+          },
+          {
+            "name": "－血族",
+            "shares": 250002,
+            "type": "other"
+          },
+          {
+            "name": "久保田 大稀",
+            "shares": 5000,
+            "type": "other",
+            "ratio": 0.42,
+            "tekiyo": "特別利害関係者など"
+          },
+          {
+            "name": "匿名1",
+            "shares": 25000,
+            "type": "other",
+            "ratio": 2.1,
+            "tekiyo": "代表取締役の血族"
+          },
+          {
+            "name": "匿名2",
+            "shares": 25000,
+            "type": "other",
+            "ratio": 2.1,
+            "tekiyo": "代表取締役の血族"
+          },
+          {
+            "name": "久保田結衣",
+            "shares": 5000,
+            "type": "other",
+            "ratio": 0.42,
+            "tekiyo": "特別利害関係者など"
+          }
+        ]
+      }
+    ],
+    "stock_options": [],
+    "notes": "auto-scraped from ipokabu.net",
+    "prospectus_url": ""
+  },
+  {
     "ticker": "710A",
     "name": "GROWTH VERSE",
     "ipo_date": "2026-12-18",
@@ -3552,7 +3698,7 @@
       {
         "label": "VC・主要株主（360日）",
         "release_date": "2026-12-09",
-        "shares": 293011179,
+        "shares": 287611171,
         "holders": [
           {
             "name": "渡邉 瞬代表取締役",
@@ -3601,73 +3747,8 @@
           },
           {
             "name": "鈴与株式会社",
-            "shares": 264670,
-            "type": "other",
-            "ratio": 2.51,
-            "tekiyo": "特別利害関係者など"
-          },
-          {
-            "name": "渡辺瞬",
-            "shares": 2301600,
-            "type": "other",
-            "ratio": 21.85,
-            "tekiyo": "代表取締役CEO"
-          },
-          {
-            "name": "JICﾍﾞﾝﾁｬｰ･ｸﾞﾛｰｽ･ﾌｧﾝﾄﾞ1号投組",
-            "shares": 1049580,
-            "type": "other",
-            "ratio": 9.97,
-            "tekiyo": "投資業(ﾌｧﾝﾄﾞ)"
-          },
-          {
-            "name": "IF Growth Opportunity F I,L.P.",
-            "shares": 896910,
-            "type": "vc",
-            "ratio": 8.52,
-            "tekiyo": "投資業(ﾌｧﾝﾄﾞ)"
-          },
-          {
-            "name": "ﾆｯｾｲ･ｷｬﾋﾟﾀﾙ7号投組",
-            "shares": 877310,
-            "type": "other",
-            "ratio": 8.33,
-            "tekiyo": "投資業(ﾌｧﾝﾄﾞ)"
-          },
-          {
-            "name": "ﾆｯｾｲ･ｷｬﾋﾟﾀﾙ11号投組",
-            "shares": 744240,
-            "type": "other",
-            "ratio": 7.07,
-            "tekiyo": "投資業(ﾌｧﾝﾄﾞ)"
-          },
-          {
-            "name": "ﾆｯｾｲ･ｷｬﾋﾟﾀﾙ9号投組",
-            "shares": 646450,
-            "type": "other",
-            "ratio": 6.14,
-            "tekiyo": "投資業(ﾌｧﾝﾄﾞ)"
-          },
-          {
-            "name": "ｲﾝｷｭﾍﾞｲﾄﾌｧﾝﾄﾞ2号投組",
-            "shares": 552370,
-            "type": "other",
-            "ratio": 5.24,
-            "tekiyo": "投資業(ﾌｧﾝﾄﾞ)"
-          },
-          {
-            "name": "ｷﾕｰﾋﾟｰ(株)",
-            "shares": 408240,
-            "type": "other",
-            "ratio": 3.88,
-            "tekiyo": "資本提携先"
-          },
-          {
-            "name": "あおぞらHYBRID3号投組",
-            "shares": 305340,
-            "type": "other",
-            "ratio": 2.9,
-            "tekiyo": "投資業(ﾌｧﾝﾄﾞ)"
+            "shares": 2646702,
+            "type": "other"
           }
         ]
       }
