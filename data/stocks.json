@@ -1070,14 +1070,12 @@
       {
         "label": "VC・主要株主（180日）",
         "release_date": "2027-03-10",
-        "shares": 117867044,
+        "shares": 290003093,
         "holders": [
           {
             "name": "TS Asset Management株式会社代表取締役の資産管理会社",
-            "shares": 1750000,
-            "type": "founder",
-            "ratio": 48.47,
-            "tekiyo": "役員らが議決権の過半数所有"
+            "shares": 175000048,
+            "type": "founder"
           },
           {
             "name": "田原 眞一代表取締役社長",
@@ -1101,17 +1099,13 @@
           },
           {
             "name": "福島 昌吾元取締役",
-            "shares": 47800,
-            "type": "other",
-            "ratio": 1.32,
-            "tekiyo": "元取締役"
+            "shares": 478001,
+            "type": "other"
           },
           {
             "name": "書上 拓郎子会社の取締役",
-            "shares": 17300,
-            "type": "other",
-            "ratio": 0.48,
-            "tekiyo": "子会社の代表取締役"
+            "shares": 173000,
+            "type": "other"
           },
           {
             "name": "－",
@@ -1127,55 +1121,6 @@
             "name": "－",
             "shares": 57000,
             "type": "other"
-          },
-          {
-            "name": "田原真一",
-            "shares": 631700,
-            "type": "other",
-            "ratio": 17.5,
-            "tekiyo": "代表取締役社長兼CEO"
-          },
-          {
-            "name": "小県信也",
-            "shares": 450000,
-            "type": "other",
-            "ratio": 12.46,
-            "tekiyo": "取締役CTO"
-          },
-          {
-            "name": "伊沢智也",
-            "shares": 360000,
-            "type": "other",
-            "ratio": 9.97,
-            "tekiyo": "取締役副社長など"
-          },
-          {
-            "name": "TSV1号投組",
-            "shares": 240000,
-            "type": "other",
-            "ratio": 6.65,
-            "tekiyo": "投資業(ﾌｧﾝﾄﾞ)"
-          },
-          {
-            "name": "匿名1",
-            "shares": 6500,
-            "type": "other",
-            "ratio": 0.18,
-            "tekiyo": "従業員"
-          },
-          {
-            "name": "匿名2",
-            "shares": 6000,
-            "type": "other",
-            "ratio": 0.17,
-            "tekiyo": "従業員"
-          },
-          {
-            "name": "匿名3",
-            "shares": 5700,
-            "type": "other",
-            "ratio": 0.16,
-            "tekiyo": "子会社の従業員"
           }
         ]
       }
@@ -3698,7 +3643,7 @@
       {
         "label": "VC・主要株主（360日）",
         "release_date": "2026-12-09",
-        "shares": 287611171,
+        "shares": 293011179,
         "holders": [
           {
             "name": "渡邉 瞬代表取締役",
@@ -3747,8 +3692,73 @@
           },
           {
             "name": "鈴与株式会社",
-            "shares": 2646702,
-            "type": "other"
+            "shares": 264670,
+            "type": "other",
+            "ratio": 2.51,
+            "tekiyo": "特別利害関係者など"
+          },
+          {
+            "name": "渡辺瞬",
+            "shares": 2301600,
+            "type": "other",
+            "ratio": 21.85,
+            "tekiyo": "代表取締役CEO"
+          },
+          {
+            "name": "JICﾍﾞﾝﾁｬｰ･ｸﾞﾛｰｽ･ﾌｧﾝﾄﾞ1号投組",
+            "shares": 1049580,
+            "type": "other",
+            "ratio": 9.97,
+            "tekiyo": "投資業(ﾌｧﾝﾄﾞ)"
+          },
+          {
+            "name": "IF Growth Opportunity F I,L.P.",
+            "shares": 896910,
+            "type": "vc",
+            "ratio": 8.52,
+            "tekiyo": "投資業(ﾌｧﾝﾄﾞ)"
+          },
+          {
+            "name": "ﾆｯｾｲ･ｷｬﾋﾟﾀﾙ7号投組",
+            "shares": 877310,
+            "type": "other",
+            "ratio": 8.33,
+            "tekiyo": "投資業(ﾌｧﾝﾄﾞ)"
+          },
+          {
+            "name": "ﾆｯｾｲ･ｷｬﾋﾟﾀﾙ11号投組",
+            "shares": 744240,
+            "type": "other",
+            "ratio": 7.07,
+            "tekiyo": "投資業(ﾌｧﾝﾄﾞ)"
+          },
+          {
+            "name": "ﾆｯｾｲ･ｷｬﾋﾟﾀﾙ9号投組",
+            "shares": 646450,
+            "type": "other",
+            "ratio": 6.14,
+            "tekiyo": "投資業(ﾌｧﾝﾄﾞ)"
+          },
+          {
+            "name": "ｲﾝｷｭﾍﾞｲﾄﾌｧﾝﾄﾞ2号投組",
+            "shares": 552370,
+            "type": "other",
+            "ratio": 5.24,
+            "tekiyo": "投資業(ﾌｧﾝﾄﾞ)"
+          },
+          {
+            "name": "ｷﾕｰﾋﾟｰ(株)",
+            "shares": 408240,
+            "type": "other",
+            "ratio": 3.88,
+            "tekiyo": "資本提携先"
+          },
+          {
+            "name": "あおぞらHYBRID3号投組",
+            "shares": 305340,
+            "type": "other",
+            "ratio": 2.9,
+            "tekiyo": "投資業(ﾌｧﾝﾄﾞ)"
           }
         ]
       }
@@ -6620,7 +6630,7 @@
       {
         "label": "VC・主要株主（90日）",
         "release_date": "2026-03-23",
-        "shares": 189409579,
+        "shares": 238378877,
         "holders": [
           {
             "name": "株式会社エールユー代表取締役の資産管理会社",
@@ -6634,17 +6644,13 @@
           },
           {
             "name": "栗山 規夫代表取締役",
-            "shares": 487450,
-            "type": "founder",
-            "ratio": 10.37,
-            "tekiyo": "代表取締役Founder"
+            "shares": 48745010,
+            "type": "founder"
           },
           {
             "name": "柴田 大介代表取締役",
-            "shares": 401320,
-            "type": "founder",
-            "ratio": 8.54,
-            "tekiyo": "代表取締役CEO"
+            "shares": 4013208,
+            "type": "founder"
           },
           {
             "name": "ＭＩＣイノベーション５号投資事業有限責任組合VC",
@@ -6675,62 +6681,6 @@
             "name": "日本郵政キャピタル株式会社CVC",
             "shares": 1200402,
             "type": "vc"
-          },
-          {
-            "name": "(株)ｴｰﾙﾕｰ",
-            "shares": 1200000,
-            "type": "other",
-            "ratio": 25.54,
-            "tekiyo": "Founderの資産管理会社"
-          },
-          {
-            "name": "JICﾍﾞﾝﾁｬｰ･ｸﾞﾛｰｽ･ﾌｧﾝﾄﾞ1号投組",
-            "shares": 540210,
-            "type": "other",
-            "ratio": 11.5,
-            "tekiyo": "投資業(ﾌｧﾝﾄﾞ)"
-          },
-          {
-            "name": "MICｲﾉﾍﾞｰｼｮﾝ5号投組",
-            "shares": 240080,
-            "type": "other",
-            "ratio": 5.11,
-            "tekiyo": "投資業(ﾌｧﾝﾄﾞ)"
-          },
-          {
-            "name": "ﾆｯｾｲ･ｷｬﾋﾟﾀﾙ9号投組",
-            "shares": 234860,
-            "type": "other",
-            "ratio": 5.0,
-            "tekiyo": "投資業(ﾌｧﾝﾄﾞ)"
-          },
-          {
-            "name": "(株)ﾘﾌﾞｾﾝｽ",
-            "shares": 234840,
-            "type": "other",
-            "ratio": 5.0,
-            "tekiyo": "特別利害関係者など"
-          },
-          {
-            "name": "SpiralCapitalJapanFund2号投組",
-            "shares": 210080,
-            "type": "other",
-            "ratio": 4.47,
-            "tekiyo": "投資業(ﾌｧﾝﾄﾞ)"
-          },
-          {
-            "name": "SBI4&5投組",
-            "shares": 120040,
-            "type": "other",
-            "ratio": 2.55,
-            "tekiyo": "投資業(ﾌｧﾝﾄﾞ)"
-          },
-          {
-            "name": "日本郵政ｷｬﾋﾟﾀﾙ(株)",
-            "shares": 120040,
-            "type": "other",
-            "ratio": 2.55,
-            "tekiyo": "投資業(ﾌｧﾝﾄﾞ)"
           }
         ]
       }
