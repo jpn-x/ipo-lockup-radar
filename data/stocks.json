@@ -1225,7 +1225,7 @@
       {
         "label": "VC・主要株主（180日）",
         "release_date": "2027-06-06",
-        "shares": 2819567061,
+        "shares": 2804920704,
         "holders": [
           {
             "name": "濵渦 伸次代表取締役",
@@ -1249,8 +1249,10 @@
           },
           {
             "name": "江藤 大宗代表取締役",
-            "shares": 44761504,
-            "type": "founder"
+            "shares": 4476150,
+            "type": "founder",
+            "ratio": 4.97,
+            "tekiyo": "代表取締役など"
           },
           {
             "name": "トヨタ・インベンション・パート ナーズ株式会社CVC",
@@ -1264,8 +1266,10 @@
           },
           {
             "name": "Pleiad-Minerva Japan Growth Opportunities LPVC",
-            "shares": 20501502,
-            "type": "vc"
+            "shares": 2050150,
+            "type": "vc",
+            "ratio": 2.28,
+            "tekiyo": "投資業(ﾌｧﾝﾄﾞ)"
           },
           {
             "name": "－従業員",
@@ -1274,8 +1278,80 @@
           },
           {
             "name": "TT Lion Partners株式会社CVC",
-            "shares": 12065001,
-            "type": "vc"
+            "shares": 1206500,
+            "type": "vc",
+            "ratio": 1.34,
+            "tekiyo": "投資業(ﾌｧﾝﾄﾞ)"
+          },
+          {
+            "name": "浜渦伸次",
+            "shares": 24732650,
+            "type": "other",
+            "ratio": 27.45,
+            "tekiyo": "代表取締役社長など"
+          },
+          {
+            "name": "(株)ｵｰﾌﾟﾝﾊｳｽｸﾞﾙｰﾌﾟ",
+            "shares": 7701000,
+            "type": "other",
+            "ratio": 8.55,
+            "tekiyo": "取引先"
+          },
+          {
+            "name": "(株)ｾｺｲｱ",
+            "shares": 5567600,
+            "type": "other",
+            "ratio": 6.18,
+            "tekiyo": "投資業(ﾌｧﾝﾄﾞ)"
+          },
+          {
+            "name": "ANRI4号投組",
+            "shares": 5016000,
+            "type": "other",
+            "ratio": 5.57,
+            "tekiyo": "投資業(ﾌｧﾝﾄﾞ)"
+          },
+          {
+            "name": "ﾄﾖﾀ･ｲﾝﾍﾞﾝｼｮﾝ･ﾊﾟｰﾄﾅｰｽﾞ(株)",
+            "shares": 4022500,
+            "type": "other",
+            "ratio": 4.47,
+            "tekiyo": "投資業(ﾌｧﾝﾄﾞ)"
+          },
+          {
+            "name": "SBIﾎｰﾙﾃﾞｨﾝｸﾞｽ(株)",
+            "shares": 3218000,
+            "type": "other",
+            "ratio": 3.57,
+            "tekiyo": "特別利害関係者など"
+          },
+          {
+            "name": "匿名1",
+            "shares": 1372300,
+            "type": "other",
+            "ratio": 1.52,
+            "tekiyo": "従業員"
+          },
+          {
+            "name": "中条貴之",
+            "shares": 1182750,
+            "type": "other",
+            "ratio": 1.31,
+            "tekiyo": "特別利害関係者など"
+          },
+          {
+            "name": "匿名2",
+            "shares": 1087750,
+            "type": "other",
+            "ratio": 1.21,
+            "tekiyo": "従業員"
+          },
+          {
+            "name": "ﾆｯｾｲ・ｷｬﾋﾟﾀﾙ12号投組",
+            "shares": 1048300,
+            "type": "other",
+            "ratio": 1.16,
+            "tekiyo": "投資業(ﾌｧﾝﾄﾞ)"
           }
         ]
       }
